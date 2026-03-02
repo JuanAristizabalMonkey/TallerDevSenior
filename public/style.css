@@ -1,0 +1,115 @@
+:root {
+  --verde: #2ecc71;
+  --rojo: #e74c3c;
+  --amarillo: #f1c40f;
+  --fondo: #f8fafc;
+  --card-bg: #ffffff;
+  --texto: #2d3436;
+  --sombra: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+header {
+  background: linear-gradient(135deg, #1e272e, #2f3640);
+  color: white;
+  padding: 1.2rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+header div {
+  display: flex;
+  gap: 0.8rem;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #0984e3;
+  color: white;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:disabled {
+  background: #b2bec3;
+  cursor: not-allowed;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  margin: 0.3rem 0;
+}
+
+.estado {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.estado.disponible {
+  color: var(--verde);
+}
+
+.estado.ocupado {
+  color: var(--rojo);
+}
+
+.estado.mantenimiento {
+  color: var(--amarillo);
+}
+
+.botones-card {
+  margin-top: 1rem;
+  display: flex;
+  gap: 0.5rem;
+}
